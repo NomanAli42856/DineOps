@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BussinessApplication.BL.Customer">
+    <Position X="8.25" Y="5.5" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>ACQAKIABEAC0ABAAAAIABCAAAAYAAEAAAAEAAgAAAAA=</HashCode>
+      <FileName>BL\Customer.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.BL.Manager">
+    <Position X="12" Y="5.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAEAAAAAAAAAAAABCAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>BL\Manager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.BL.Person">
+    <Position X="10.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAABAAAAAAAIBDAAAAAEAABAAAAEAgAAAIA=</HashCode>
+      <FileName>BL\Person.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.BL.Product">
+    <Position X="15.25" Y="7" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAAAAACAAABRAAAAAEAABAAIAMAAAAAAA=</HashCode>
+      <FileName>BL\Product.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.BL.Order">
+    <Position X="5" Y="6.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAIEQAAAAAAAAAQABAAAAAAAACCAAAAAAAAAAAA=</HashCode>
+      <FileName>BL\Order.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.DL.CustomerDL">
+    <Position X="18.75" Y="0.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAFAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>DL\CustomerDL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.DL.PersonDL">
+    <Position X="18.75" Y="3.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAIAAACAAAgAAAIAgAEAAAQAQAAAIAAAAA=</HashCode>
+      <FileName>DL\PersonDL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.DL.ProductDL">
+    <Position X="18.75" Y="7.5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAgBgAAEQAAAAAAACgAAEggAAAAAAAAAAAAJAACAAA=</HashCode>
+      <FileName>DL\ProductDL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.UI.CustomerUI">
+    <Position X="0.75" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAAAAAAAAAAAACABAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>UI\CustomerUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.UI.DriverUI">
+    <Position X="0.75" Y="8.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>ACBAAAABAAAAgAAAAAAAAAIAAAAAUAAQAAAAAAAAACA=</HashCode>
+      <FileName>UI\DriverUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.UI.ManagerUI">
+    <Position X="0.75" Y="2.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>UI\ManagerUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.UI.OrderUI">
+    <Position X="0.75" Y="3.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAIAAAABAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>UI\OrderUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.UI.PersonUI">
+    <Position X="0.75" Y="5.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABEAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>UI\PersonUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BussinessApplication.UI.ProductUI">
+    <Position X="0.75" Y="7" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABBAAAAAAAAgAAAAAAAAAAAAAAQAAAAAAAAAAA=</HashCode>
+      <FileName>UI\ProductUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
